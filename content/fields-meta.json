@@ -1,0 +1,1703 @@
+[
+  {
+    "key": "f001",
+    "section_id": "hero",
+    "section_label": "Accueil (hero)",
+    "tag": "div",
+    "label": "Baillargues · Montpellier Méditerranée"
+  },
+  {
+    "key": "f002",
+    "section_id": "hero",
+    "section_label": "Accueil (hero)",
+    "tag": "h1",
+    "label": "Bienvenue à La Cabane"
+  },
+  {
+    "key": "f003",
+    "section_id": "hero",
+    "section_label": "Accueil (hero)",
+    "tag": "p",
+    "label": "Un studio indépendant, chaleureux et parfaitement équipé, avec cour pr"
+  },
+  {
+    "key": "f004",
+    "section_id": "hero",
+    "section_label": "Accueil (hero)",
+    "tag": "span",
+    "label": "Entrée autonome · Boîte à clés sécurisée"
+  },
+  {
+    "key": "f005",
+    "section_id": "hero",
+    "section_label": "Accueil (hero)",
+    "tag": "strong",
+    "label": "CODE 02-25"
+  },
+  {
+    "key": "f006",
+    "section_id": "stats",
+    "section_label": "Bandeau chiffres clés",
+    "tag": "b",
+    "label": "Entrée autonome"
+  },
+  {
+    "key": "f007",
+    "section_id": "stats",
+    "section_label": "Bandeau chiffres clés",
+    "tag": "span",
+    "label": "Boîte à clés sécurisée"
+  },
+  {
+    "key": "f008",
+    "section_id": "stats",
+    "section_label": "Bandeau chiffres clés",
+    "tag": "b",
+    "label": "Wi‑Fi fibre"
+  },
+  {
+    "key": "f009",
+    "section_id": "stats",
+    "section_label": "Bandeau chiffres clés",
+    "tag": "span",
+    "label": "Livebox-E200"
+  },
+  {
+    "key": "f010",
+    "section_id": "stats",
+    "section_label": "Bandeau chiffres clés",
+    "tag": "b",
+    "label": "Cour privative"
+  },
+  {
+    "key": "f011",
+    "section_id": "stats",
+    "section_label": "Bandeau chiffres clés",
+    "tag": "span",
+    "label": "Mobilier extérieur"
+  },
+  {
+    "key": "f012",
+    "section_id": "stats",
+    "section_label": "Bandeau chiffres clés",
+    "tag": "b",
+    "label": "Climatisation"
+  },
+  {
+    "key": "f013",
+    "section_id": "stats",
+    "section_label": "Bandeau chiffres clés",
+    "tag": "span",
+    "label": "Confort toute l’année"
+  },
+  {
+    "key": "f014",
+    "section_id": "studio",
+    "section_label": "Le studio",
+    "tag": "div",
+    "label": "Le studio"
+  },
+  {
+    "key": "f015",
+    "section_id": "studio",
+    "section_label": "Le studio",
+    "tag": "h2",
+    "label": "Un cocon pratique et soigné"
+  },
+  {
+    "key": "f016",
+    "section_id": "studio",
+    "section_label": "Le studio",
+    "tag": "p",
+    "label": "Lit double 160, possibilité d’ajouter un lit simple sur demande, kitch"
+  },
+  {
+    "key": "f017",
+    "section_id": "studio",
+    "section_label": "Le studio",
+    "tag": "h3",
+    "label": "Pièce de vie lumineuse"
+  },
+  {
+    "key": "f018",
+    "section_id": "studio",
+    "section_label": "Le studio",
+    "tag": "span",
+    "label": "Chambre, bureau et rangements"
+  },
+  {
+    "key": "f019",
+    "section_id": "studio",
+    "section_label": "Le studio",
+    "tag": "h3",
+    "label": "Cour privative"
+  },
+  {
+    "key": "f020",
+    "section_id": "studio",
+    "section_label": "Le studio",
+    "tag": "span",
+    "label": "Transats et espace extérieur"
+  },
+  {
+    "key": "f021",
+    "section_id": "gallery",
+    "section_label": "Galerie",
+    "tag": "div",
+    "label": "Galerie"
+  },
+  {
+    "key": "f022",
+    "section_id": "gallery",
+    "section_label": "Galerie",
+    "tag": "h2",
+    "label": "Découvrez La Cabane"
+  },
+  {
+    "key": "f023",
+    "section_id": "gallery",
+    "section_label": "Galerie",
+    "tag": "figcaption",
+    "label": "Cour privative"
+  },
+  {
+    "key": "f024",
+    "section_id": "gallery",
+    "section_label": "Galerie",
+    "tag": "figcaption",
+    "label": "Entrée et stationnement"
+  },
+  {
+    "key": "f025",
+    "section_id": "gallery",
+    "section_label": "Galerie",
+    "tag": "figcaption",
+    "label": "Salle d’eau"
+  },
+  {
+    "key": "f026",
+    "section_id": "gallery",
+    "section_label": "Galerie",
+    "tag": "figcaption",
+    "label": "Douche à l’italienne"
+  },
+  {
+    "key": "f027",
+    "section_id": "gallery",
+    "section_label": "Galerie",
+    "tag": "figcaption",
+    "label": "Coin bureau et iMac"
+  },
+  {
+    "key": "f028",
+    "section_id": "gallery",
+    "section_label": "Galerie",
+    "tag": "figcaption",
+    "label": "Configuration double + simple"
+  },
+  {
+    "key": "f029",
+    "section_id": "gallery",
+    "section_label": "Galerie",
+    "tag": "figcaption",
+    "label": "Chambre flexible"
+  },
+  {
+    "key": "f030",
+    "section_id": "gallery",
+    "section_label": "Galerie",
+    "tag": "figcaption",
+    "label": "Chambre et décoration"
+  },
+  {
+    "key": "f031",
+    "section_id": "gallery",
+    "section_label": "Galerie",
+    "tag": "figcaption",
+    "label": "Vue générale du studio"
+  },
+  {
+    "key": "f032",
+    "section_id": "gallery",
+    "section_label": "Galerie",
+    "tag": "figcaption",
+    "label": "Espace de vie"
+  },
+  {
+    "key": "f033",
+    "section_id": "gallery",
+    "section_label": "Galerie",
+    "tag": "figcaption",
+    "label": "Kitchenette équipée"
+  },
+  {
+    "key": "f034",
+    "section_id": "gallery",
+    "section_label": "Galerie",
+    "tag": "figcaption",
+    "label": "Lit double 160"
+  },
+  {
+    "key": "f035",
+    "section_id": "arrival",
+    "section_label": "Arrivée",
+    "tag": "div",
+    "label": "Arrivée"
+  },
+  {
+    "key": "f036",
+    "section_id": "arrival",
+    "section_label": "Arrivée",
+    "tag": "h2",
+    "label": "Une installation simple"
+  },
+  {
+    "key": "f037",
+    "section_id": "arrival",
+    "section_label": "Arrivée",
+    "tag": "h3",
+    "label": "Adresse"
+  },
+  {
+    "key": "f038",
+    "section_id": "arrival",
+    "section_label": "Arrivée",
+    "tag": "p",
+    "label": "6 rue de la Croix d’Avignon, 34670 Baillargues"
+  },
+  {
+    "key": "f039",
+    "section_id": "arrival",
+    "section_label": "Arrivée",
+    "tag": "h3",
+    "label": "Horaires"
+  },
+  {
+    "key": "f040",
+    "section_id": "arrival",
+    "section_label": "Arrivée",
+    "tag": "p",
+    "label": "Arrivée à partir de 18h. Départ avant 10h."
+  },
+  {
+    "key": "f041",
+    "section_id": "arrival",
+    "section_label": "Arrivée",
+    "tag": "h3",
+    "label": "Boîte à clés"
+  },
+  {
+    "key": "f042",
+    "section_id": "arrival",
+    "section_label": "Arrivée",
+    "tag": "p",
+    "label": "Située à droite du portail. Code 02-25 . Vous y trouverez les clés du "
+  },
+  {
+    "key": "f043",
+    "section_id": "arrival",
+    "section_label": "Arrivée",
+    "tag": "h3",
+    "label": "Stationnement"
+  },
+  {
+    "key": "f044",
+    "section_id": "arrival",
+    "section_label": "Arrivée",
+    "tag": "p",
+    "label": "Gratuit dans la rue, sur les emplacements matérialisés au sol."
+  },
+  {
+    "key": "f045",
+    "section_id": "practical",
+    "section_label": "Infos pratiques (wifi...)",
+    "tag": "div",
+    "label": "Pratique"
+  },
+  {
+    "key": "f046",
+    "section_id": "practical",
+    "section_label": "Infos pratiques (wifi...)",
+    "tag": "h2",
+    "label": "Tout pour un séjour facile"
+  },
+  {
+    "key": "f047",
+    "section_id": "practical",
+    "section_label": "Infos pratiques (wifi...)",
+    "tag": "h3",
+    "label": "Wi‑Fi fibre"
+  },
+  {
+    "key": "f048",
+    "section_id": "practical",
+    "section_label": "Infos pratiques (wifi...)",
+    "tag": "p",
+    "label": "Réseau : Livebox-E200"
+  },
+  {
+    "key": "f049",
+    "section_id": "practical",
+    "section_label": "Infos pratiques (wifi...)",
+    "tag": "code",
+    "label": "XJVwwU7ggvPc7EKsMK"
+  },
+  {
+    "key": "f050",
+    "section_id": "practical",
+    "section_label": "Infos pratiques (wifi...)",
+    "tag": "h3",
+    "label": "iMac & divertissement"
+  },
+  {
+    "key": "f051",
+    "section_id": "practical",
+    "section_label": "Infos pratiques (wifi...)",
+    "tag": "p",
+    "label": "Session Airbnb sans code, TV Orange et Netflix."
+  },
+  {
+    "key": "f052",
+    "section_id": "practical",
+    "section_label": "Infos pratiques (wifi...)",
+    "tag": "h3",
+    "label": "Kitchenette"
+  },
+  {
+    "key": "f053",
+    "section_id": "practical",
+    "section_label": "Infos pratiques (wifi...)",
+    "tag": "p",
+    "label": "Machine expresso, vaisselle, micro-ondes, réfrigérateur et lave-linge."
+  },
+  {
+    "key": "f054",
+    "section_id": "practical",
+    "section_label": "Infos pratiques (wifi...)",
+    "tag": "h3",
+    "label": "Inclus"
+  },
+  {
+    "key": "f055",
+    "section_id": "practical",
+    "section_label": "Infos pratiques (wifi...)",
+    "tag": "p",
+    "label": "Draps, serviettes, gel douche, shampoing et papier toilette."
+  },
+  {
+    "key": "f056",
+    "section_id": "services",
+    "section_label": "Services supplémentaires",
+    "tag": "div",
+    "label": "Options"
+  },
+  {
+    "key": "f057",
+    "section_id": "services",
+    "section_label": "Services supplémentaires",
+    "tag": "h2",
+    "label": "Services supplémentaires"
+  },
+  {
+    "key": "f058",
+    "section_id": "services",
+    "section_label": "Services supplémentaires",
+    "tag": "p",
+    "label": "Merci de réserver ces services à l’avance pour nous permettre de nous "
+  },
+  {
+    "key": "f059",
+    "section_id": "services",
+    "section_label": "Services supplémentaires",
+    "tag": "h3",
+    "label": "Check-in anticipé"
+  },
+  {
+    "key": "f060",
+    "section_id": "services",
+    "section_label": "Services supplémentaires",
+    "tag": "p",
+    "label": "Dès 12h au lieu de 18h."
+  },
+  {
+    "key": "f061",
+    "section_id": "services",
+    "section_label": "Services supplémentaires",
+    "tag": "h3",
+    "label": "Check-out tardif"
+  },
+  {
+    "key": "f062",
+    "section_id": "services",
+    "section_label": "Services supplémentaires",
+    "tag": "p",
+    "label": "Jusqu’à 13h au lieu de 10h."
+  },
+  {
+    "key": "f063",
+    "section_id": "services",
+    "section_label": "Services supplémentaires",
+    "tag": "h3",
+    "label": "Accès privé piscine"
+  },
+  {
+    "key": "f064",
+    "section_id": "services",
+    "section_label": "Services supplémentaires",
+    "tag": "p",
+    "label": "15h–18h, de mai à septembre, sur réservation. Serviettes et chaises lo"
+  },
+  {
+    "key": "f065",
+    "section_id": "services",
+    "section_label": "Services supplémentaires",
+    "tag": "div",
+    "label": "15 €/pers."
+  },
+  {
+    "key": "f066",
+    "section_id": "services",
+    "section_label": "Services supplémentaires",
+    "tag": "h3",
+    "label": "Équipements bébé"
+  },
+  {
+    "key": "f067",
+    "section_id": "services",
+    "section_label": "Services supplémentaires",
+    "tag": "p",
+    "label": "Lit parapluie et table à langer avec coussin."
+  },
+  {
+    "key": "f068",
+    "section_id": "rules",
+    "section_label": "Règles",
+    "tag": "div",
+    "label": "Règles"
+  },
+  {
+    "key": "f069",
+    "section_id": "rules",
+    "section_label": "Règles",
+    "tag": "h2",
+    "label": "Quelques attentions essentielles"
+  },
+  {
+    "key": "f070",
+    "section_id": "rules",
+    "section_label": "Règles",
+    "tag": "li",
+    "label": "Logement strictement non-fumeur. Fumer uniquement à l’extérieur."
+  },
+  {
+    "key": "f071",
+    "section_id": "rules",
+    "section_label": "Règles",
+    "tag": "li",
+    "label": "Respect du voisinage, particulièrement entre 22h et 6h. Les fêtes sont"
+  },
+  {
+    "key": "f072",
+    "section_id": "rules",
+    "section_label": "Règles",
+    "tag": "li",
+    "label": "Seuls les voyageurs enregistrés peuvent séjourner."
+  },
+  {
+    "key": "f073",
+    "section_id": "rules",
+    "section_label": "Règles",
+    "tag": "li",
+    "label": "Les animaux ne sont pas autorisés."
+  },
+  {
+    "key": "f074",
+    "section_id": "rules",
+    "section_label": "Règles",
+    "tag": "li",
+    "label": "Toute clé perdue sera facturée."
+  },
+  {
+    "key": "f075",
+    "section_id": "rules",
+    "section_label": "Règles",
+    "tag": "li",
+    "label": "Merci de laisser le logement propre et de vider les poubelles au dépar"
+  },
+  {
+    "key": "f076",
+    "section_id": "host",
+    "section_label": "Votre hôte",
+    "tag": "div",
+    "label": "Votre hôte"
+  },
+  {
+    "key": "f077",
+    "section_id": "host",
+    "section_label": "Votre hôte",
+    "tag": "h2",
+    "label": "Une expérience reconnue"
+  },
+  {
+    "key": "f078",
+    "section_id": "host",
+    "section_label": "Votre hôte",
+    "tag": "h3",
+    "label": "Simon · Superhôte"
+  },
+  {
+    "key": "f079",
+    "section_id": "host",
+    "section_label": "Votre hôte",
+    "tag": "p",
+    "label": "232 évaluations · 4,93/5 · 3 ans d’expérience"
+  },
+  {
+    "key": "f080",
+    "section_id": "host",
+    "section_label": "Votre hôte",
+    "tag": "p",
+    "label": "Vanessa et Simon restent disponibles pendant votre séjour."
+  },
+  {
+    "key": "f081",
+    "section_id": "shopping",
+    "section_label": "Courses à proximité",
+    "tag": "div",
+    "label": "Pratique"
+  },
+  {
+    "key": "f082",
+    "section_id": "shopping",
+    "section_label": "Courses à proximité",
+    "tag": "h2",
+    "label": "Courses à proximité"
+  },
+  {
+    "key": "f083",
+    "section_id": "shopping",
+    "section_label": "Courses à proximité",
+    "tag": "p",
+    "label": "Tous les boutons ouvrent directement l’itinéraire dans Google Maps."
+  },
+  {
+    "key": "f084",
+    "section_id": "shopping",
+    "section_label": "Courses à proximité",
+    "tag": "h3",
+    "label": "Intermarché Super Baillargues"
+  },
+  {
+    "key": "f085",
+    "section_id": "shopping",
+    "section_label": "Courses à proximité",
+    "tag": "p",
+    "label": "Baillargues · Courses du quotidien"
+  },
+  {
+    "key": "f086",
+    "section_id": "shopping",
+    "section_label": "Courses à proximité",
+    "tag": "p",
+    "label": "Supermarché pratique à quelques minutes."
+  },
+  {
+    "key": "f087",
+    "section_id": "shopping",
+    "section_label": "Courses à proximité",
+    "tag": "h3",
+    "label": "Lidl Saint-Brès"
+  },
+  {
+    "key": "f088",
+    "section_id": "shopping",
+    "section_label": "Courses à proximité",
+    "tag": "p",
+    "label": "486 avenue de Nîmes · 34670 Saint-Brès"
+  },
+  {
+    "key": "f089",
+    "section_id": "shopping",
+    "section_label": "Courses à proximité",
+    "tag": "p",
+    "label": "Bon rapport qualité-prix et produits frais."
+  },
+  {
+    "key": "f090",
+    "section_id": "shopping",
+    "section_label": "Courses à proximité",
+    "tag": "h3",
+    "label": "E.Leclerc Saint-Aunès"
+  },
+  {
+    "key": "f091",
+    "section_id": "shopping",
+    "section_label": "Courses à proximité",
+    "tag": "p",
+    "label": "Saint-Aunès · Grand choix"
+  },
+  {
+    "key": "f092",
+    "section_id": "shopping",
+    "section_label": "Courses à proximité",
+    "tag": "p",
+    "label": "Hypermarché, carburant et galerie commerciale."
+  },
+  {
+    "key": "f093",
+    "section_id": "shopping",
+    "section_label": "Courses à proximité",
+    "tag": "h3",
+    "label": "Provenc'Halles"
+  },
+  {
+    "key": "f094",
+    "section_id": "shopping",
+    "section_label": "Courses à proximité",
+    "tag": "p",
+    "label": "Baillargues · Fruits et légumes"
+  },
+  {
+    "key": "f095",
+    "section_id": "shopping",
+    "section_label": "Courses à proximité",
+    "tag": "p",
+    "label": "Primeur local pour les produits frais."
+  },
+  {
+    "key": "f096",
+    "section_id": "shopping",
+    "section_label": "Courses à proximité",
+    "tag": "h3",
+    "label": "Le Carré Frais"
+  },
+  {
+    "key": "f097",
+    "section_id": "shopping",
+    "section_label": "Courses à proximité",
+    "tag": "p",
+    "label": "Baillargues · Épicerie-primeur"
+  },
+  {
+    "key": "f098",
+    "section_id": "shopping",
+    "section_label": "Courses à proximité",
+    "tag": "p",
+    "label": "Produits frais et produits locaux."
+  },
+  {
+    "key": "f099",
+    "section_id": "shopping",
+    "section_label": "Courses à proximité",
+    "tag": "h3",
+    "label": "Maison Allorent"
+  },
+  {
+    "key": "f100",
+    "section_id": "shopping",
+    "section_label": "Courses à proximité",
+    "tag": "p",
+    "label": "Baillargues · Boulangerie"
+  },
+  {
+    "key": "f101",
+    "section_id": "shopping",
+    "section_label": "Courses à proximité",
+    "tag": "p",
+    "label": "Pain, viennoiseries et pâtisseries."
+  },
+  {
+    "key": "f102",
+    "section_id": "restaurants",
+    "section_label": "Restaurants",
+    "tag": "div",
+    "label": "Bonnes tables"
+  },
+  {
+    "key": "f103",
+    "section_id": "restaurants",
+    "section_label": "Restaurants",
+    "tag": "h2",
+    "label": "Restaurants recommandés"
+  },
+  {
+    "key": "f104",
+    "section_id": "restaurants",
+    "section_label": "Restaurants",
+    "tag": "p",
+    "label": "Des adresses proches du studio jusqu’aux belles tables de Montpellier."
+  },
+  {
+    "key": "f105",
+    "section_id": "restaurants",
+    "section_label": "Restaurants",
+    "tag": "h3",
+    "label": "Chez Oudi’s"
+  },
+  {
+    "key": "f106",
+    "section_id": "restaurants",
+    "section_label": "Restaurants",
+    "tag": "p",
+    "label": "Mauguio · Cuisine libanaise"
+  },
+  {
+    "key": "f107",
+    "section_id": "restaurants",
+    "section_label": "Restaurants",
+    "tag": "p",
+    "label": "Mezzés, grillades et assiettes généreuses."
+  },
+  {
+    "key": "f108",
+    "section_id": "restaurants",
+    "section_label": "Restaurants",
+    "tag": "h3",
+    "label": "Le Palanquin"
+  },
+  {
+    "key": "f109",
+    "section_id": "restaurants",
+    "section_label": "Restaurants",
+    "tag": "p",
+    "label": "Mauguio · Cuisine asiatique"
+  },
+  {
+    "key": "f110",
+    "section_id": "restaurants",
+    "section_label": "Restaurants",
+    "tag": "p",
+    "label": "Une adresse asiatique appréciée à proximité."
+  },
+  {
+    "key": "f111",
+    "section_id": "restaurants",
+    "section_label": "Restaurants",
+    "tag": "h3",
+    "label": "Duke"
+  },
+  {
+    "key": "f112",
+    "section_id": "restaurants",
+    "section_label": "Restaurants",
+    "tag": "p",
+    "label": "Baillargues · Burgers"
+  },
+  {
+    "key": "f113",
+    "section_id": "restaurants",
+    "section_label": "Restaurants",
+    "tag": "p",
+    "label": "Ambiance décontractée et pratique en famille."
+  },
+  {
+    "key": "f114",
+    "section_id": "restaurants",
+    "section_label": "Restaurants",
+    "tag": "h3",
+    "label": "Del Sogno"
+  },
+  {
+    "key": "f115",
+    "section_id": "restaurants",
+    "section_label": "Restaurants",
+    "tag": "p",
+    "label": "Baillargues · Pizzeria"
+  },
+  {
+    "key": "f116",
+    "section_id": "restaurants",
+    "section_label": "Restaurants",
+    "tag": "p",
+    "label": "Pizzas et cuisine italienne près du logement."
+  },
+  {
+    "key": "f117",
+    "section_id": "restaurants",
+    "section_label": "Restaurants",
+    "tag": "h3",
+    "label": "Marché du Lez"
+  },
+  {
+    "key": "f118",
+    "section_id": "restaurants",
+    "section_label": "Restaurants",
+    "tag": "p",
+    "label": "Montpellier · Food court & lifestyle"
+  },
+  {
+    "key": "f119",
+    "section_id": "restaurants",
+    "section_label": "Restaurants",
+    "tag": "p",
+    "label": "Plusieurs cuisines, boutiques, brocante et ambiance animée."
+  },
+  {
+    "key": "f120",
+    "section_id": "restaurants",
+    "section_label": "Restaurants",
+    "tag": "h3",
+    "label": "Rocco et sa mère"
+  },
+  {
+    "key": "f121",
+    "section_id": "restaurants",
+    "section_label": "Restaurants",
+    "tag": "p",
+    "label": "Montpellier · Italien"
+  },
+  {
+    "key": "f122",
+    "section_id": "restaurants",
+    "section_label": "Restaurants",
+    "tag": "p",
+    "label": "Cuisine italienne généreuse et chaleureuse."
+  },
+  {
+    "key": "f123",
+    "section_id": "restaurants",
+    "section_label": "Restaurants",
+    "tag": "h3",
+    "label": "Le Bouchon Saint-Roch"
+  },
+  {
+    "key": "f124",
+    "section_id": "restaurants",
+    "section_label": "Restaurants",
+    "tag": "p",
+    "label": "Montpellier · Bouchon lyonnais"
+  },
+  {
+    "key": "f125",
+    "section_id": "restaurants",
+    "section_label": "Restaurants",
+    "tag": "p",
+    "label": "Cuisine traditionnelle au cœur du quartier Saint-Roch."
+  },
+  {
+    "key": "f126",
+    "section_id": "restaurants",
+    "section_label": "Restaurants",
+    "tag": "h3",
+    "label": "Les Jardins de Marrakech"
+  },
+  {
+    "key": "f127",
+    "section_id": "restaurants",
+    "section_label": "Restaurants",
+    "tag": "p",
+    "label": "Montpellier · Marocain"
+  },
+  {
+    "key": "f128",
+    "section_id": "restaurants",
+    "section_label": "Restaurants",
+    "tag": "p",
+    "label": "Tajines, couscous et cadre dépaysant."
+  },
+  {
+    "key": "f129",
+    "section_id": "restaurants",
+    "section_label": "Restaurants",
+    "tag": "h3",
+    "label": "Le Petit Jardin"
+  },
+  {
+    "key": "f130",
+    "section_id": "restaurants",
+    "section_label": "Restaurants",
+    "tag": "p",
+    "label": "Montpellier · Méditerranéen"
+  },
+  {
+    "key": "f131",
+    "section_id": "restaurants",
+    "section_label": "Restaurants",
+    "tag": "p",
+    "label": "Cadre élégant dans l’Écusson."
+  },
+  {
+    "key": "f132",
+    "section_id": "restaurants",
+    "section_label": "Restaurants",
+    "tag": "h3",
+    "label": "Terminal #1"
+  },
+  {
+    "key": "f133",
+    "section_id": "restaurants",
+    "section_label": "Restaurants",
+    "tag": "p",
+    "label": "Montpellier · Cuisine créative"
+  },
+  {
+    "key": "f134",
+    "section_id": "restaurants",
+    "section_label": "Restaurants",
+    "tag": "p",
+    "label": "Adresse contemporaine pour une expérience plus gastronomique."
+  },
+  {
+    "key": "f135",
+    "section_id": "restaurants",
+    "section_label": "Restaurants",
+    "tag": "h3",
+    "label": "Leclère"
+  },
+  {
+    "key": "f136",
+    "section_id": "restaurants",
+    "section_label": "Restaurants",
+    "tag": "p",
+    "label": "Montpellier · Gastronomique"
+  },
+  {
+    "key": "f137",
+    "section_id": "restaurants",
+    "section_label": "Restaurants",
+    "tag": "p",
+    "label": "Cuisine d’auteur et produits de saison."
+  },
+  {
+    "key": "f138",
+    "section_id": "restaurants",
+    "section_label": "Restaurants",
+    "tag": "h3",
+    "label": "Anisette et Brochettes"
+  },
+  {
+    "key": "f139",
+    "section_id": "restaurants",
+    "section_label": "Restaurants",
+    "tag": "p",
+    "label": "Palavas-les-Flots · Grillades"
+  },
+  {
+    "key": "f140",
+    "section_id": "restaurants",
+    "section_label": "Restaurants",
+    "tag": "p",
+    "label": "Brochettes et ambiance conviviale près de la mer."
+  },
+  {
+    "key": "f141",
+    "section_id": "family",
+    "section_label": "Activités en famille",
+    "tag": "div",
+    "label": "En famille"
+  },
+  {
+    "key": "f142",
+    "section_id": "family",
+    "section_label": "Activités en famille",
+    "tag": "h2",
+    "label": "Activités avec les enfants"
+  },
+  {
+    "key": "f143",
+    "section_id": "family",
+    "section_label": "Activités en famille",
+    "tag": "h3",
+    "label": "Planet Ocean Montpellier"
+  },
+  {
+    "key": "f144",
+    "section_id": "family",
+    "section_label": "Activités en famille",
+    "tag": "p",
+    "label": "Odysseum · Aquarium & planétarium"
+  },
+  {
+    "key": "f145",
+    "section_id": "family",
+    "section_label": "Activités en famille",
+    "tag": "p",
+    "label": "Une sortie immersive des fonds marins jusqu’aux étoiles."
+  },
+  {
+    "key": "f146",
+    "section_id": "family",
+    "section_label": "Activités en famille",
+    "tag": "h3",
+    "label": "Zoo de Lunaret"
+  },
+  {
+    "key": "f147",
+    "section_id": "family",
+    "section_label": "Activités en famille",
+    "tag": "p",
+    "label": "Montpellier · Gratuit"
+  },
+  {
+    "key": "f148",
+    "section_id": "family",
+    "section_label": "Activités en famille",
+    "tag": "p",
+    "label": "Grand parc animalier, sentier botanique et aire de jeux."
+  },
+  {
+    "key": "f149",
+    "section_id": "family",
+    "section_label": "Activités en famille",
+    "tag": "h3",
+    "label": "Mille Formes"
+  },
+  {
+    "key": "f150",
+    "section_id": "family",
+    "section_label": "Activités en famille",
+    "tag": "p",
+    "label": "Montpellier · 0–6 ans"
+  },
+  {
+    "key": "f151",
+    "section_id": "family",
+    "section_label": "Activités en famille",
+    "tag": "p",
+    "label": "Centre d’initiation à l’art pour les tout-petits."
+  },
+  {
+    "key": "f152",
+    "section_id": "family",
+    "section_label": "Activités en famille",
+    "tag": "h3",
+    "label": "Petit Paradis de Vendargues"
+  },
+  {
+    "key": "f153",
+    "section_id": "family",
+    "section_label": "Activités en famille",
+    "tag": "p",
+    "label": "Vendargues · Ferme et loisirs"
+  },
+  {
+    "key": "f154",
+    "section_id": "family",
+    "section_label": "Activités en famille",
+    "tag": "p",
+    "label": "Animaux, jeux et activités pour les jeunes enfants."
+  },
+  {
+    "key": "f155",
+    "section_id": "family",
+    "section_label": "Activités en famille",
+    "tag": "h3",
+    "label": "Parc multiglisse Gérard Bruyère"
+  },
+  {
+    "key": "f156",
+    "section_id": "family",
+    "section_label": "Activités en famille",
+    "tag": "p",
+    "label": "Baillargues · Jeux & glisse"
+  },
+  {
+    "key": "f157",
+    "section_id": "family",
+    "section_label": "Activités en famille",
+    "tag": "p",
+    "label": "Espaces ludiques, jeux d’eau et activités de glisse."
+  },
+  {
+    "key": "f158",
+    "section_id": "family",
+    "section_label": "Activités en famille",
+    "tag": "h3",
+    "label": "Odysseum"
+  },
+  {
+    "key": "f159",
+    "section_id": "family",
+    "section_label": "Activités en famille",
+    "tag": "p",
+    "label": "Montpellier · Loisirs"
+  },
+  {
+    "key": "f160",
+    "section_id": "family",
+    "section_label": "Activités en famille",
+    "tag": "p",
+    "label": "Cinéma, bowling, trampoline, restaurants et shopping."
+  },
+  {
+    "key": "f161",
+    "section_id": "family",
+    "section_label": "Activités en famille",
+    "tag": "h3",
+    "label": "Accrobranche"
+  },
+  {
+    "key": "f162",
+    "section_id": "family",
+    "section_label": "Activités en famille",
+    "tag": "p",
+    "label": "Montpellier & alentours"
+  },
+  {
+    "key": "f163",
+    "section_id": "family",
+    "section_label": "Activités en famille",
+    "tag": "p",
+    "label": "Parcours dans les arbres pour plusieurs niveaux."
+  },
+  {
+    "key": "f164",
+    "section_id": "family",
+    "section_label": "Activités en famille",
+    "tag": "h3",
+    "label": "Karting & laser game"
+  },
+  {
+    "key": "f165",
+    "section_id": "family",
+    "section_label": "Activités en famille",
+    "tag": "p",
+    "label": "Montpellier & alentours"
+  },
+  {
+    "key": "f166",
+    "section_id": "family",
+    "section_label": "Activités en famille",
+    "tag": "p",
+    "label": "Une option fun pour les groupes et les jours moins ensoleillés."
+  },
+  {
+    "key": "f167",
+    "section_id": "beaches",
+    "section_label": "Plages",
+    "tag": "div",
+    "label": "Méditerranée"
+  },
+  {
+    "key": "f168",
+    "section_id": "beaches",
+    "section_label": "Plages",
+    "tag": "h2",
+    "label": "Les plages"
+  },
+  {
+    "key": "f169",
+    "section_id": "beaches",
+    "section_label": "Plages",
+    "tag": "h3",
+    "label": "Carnon-Plage"
+  },
+  {
+    "key": "f170",
+    "section_id": "beaches",
+    "section_label": "Plages",
+    "tag": "p",
+    "label": "≈ 20 min · Port & plage"
+  },
+  {
+    "key": "f171",
+    "section_id": "beaches",
+    "section_label": "Plages",
+    "tag": "p",
+    "label": "Plage familiale, port, restaurants et animations estivales."
+  },
+  {
+    "key": "f172",
+    "section_id": "beaches",
+    "section_label": "Plages",
+    "tag": "h3",
+    "label": "Petit Travers"
+  },
+  {
+    "key": "f173",
+    "section_id": "beaches",
+    "section_label": "Plages",
+    "tag": "p",
+    "label": "≈ 25 min · Dunes"
+  },
+  {
+    "key": "f174",
+    "section_id": "beaches",
+    "section_label": "Plages",
+    "tag": "p",
+    "label": "Belle plage naturelle, facile pour une journée mer."
+  },
+  {
+    "key": "f175",
+    "section_id": "beaches",
+    "section_label": "Plages",
+    "tag": "h3",
+    "label": "Grand Travers"
+  },
+  {
+    "key": "f176",
+    "section_id": "beaches",
+    "section_label": "Plages",
+    "tag": "p",
+    "label": "≈ 30 min · Grande plage"
+  },
+  {
+    "key": "f177",
+    "section_id": "beaches",
+    "section_label": "Plages",
+    "tag": "p",
+    "label": "Longue plage de sable, ambiance plus sauvage."
+  },
+  {
+    "key": "f178",
+    "section_id": "beaches",
+    "section_label": "Plages",
+    "tag": "h3",
+    "label": "La Grande-Motte"
+  },
+  {
+    "key": "f179",
+    "section_id": "beaches",
+    "section_label": "Plages",
+    "tag": "p",
+    "label": "≈ 30 min · Station balnéaire"
+  },
+  {
+    "key": "f180",
+    "section_id": "beaches",
+    "section_label": "Plages",
+    "tag": "p",
+    "label": "Port, architecture, plages, commerces et sports nautiques."
+  },
+  {
+    "key": "f181",
+    "section_id": "beaches",
+    "section_label": "Plages",
+    "tag": "h3",
+    "label": "Palavas-les-Flots"
+  },
+  {
+    "key": "f182",
+    "section_id": "beaches",
+    "section_label": "Plages",
+    "tag": "p",
+    "label": "≈ 30 min · Animée"
+  },
+  {
+    "key": "f183",
+    "section_id": "beaches",
+    "section_label": "Plages",
+    "tag": "p",
+    "label": "Port, restaurants, fête foraine, balades et plages."
+  },
+  {
+    "key": "f184",
+    "section_id": "beaches",
+    "section_label": "Plages",
+    "tag": "h3",
+    "label": "Espiguette"
+  },
+  {
+    "key": "f185",
+    "section_id": "beaches",
+    "section_label": "Plages",
+    "tag": "p",
+    "label": "≈ 40 min · Sauvage"
+  },
+  {
+    "key": "f186",
+    "section_id": "beaches",
+    "section_label": "Plages",
+    "tag": "p",
+    "label": "Immense plage et dunes remarquables."
+  },
+  {
+    "key": "f187",
+    "section_id": "region",
+    "section_label": "Explorer la région",
+    "tag": "div",
+    "label": "Explorer"
+  },
+  {
+    "key": "f188",
+    "section_id": "region",
+    "section_label": "Explorer la région",
+    "tag": "h2",
+    "label": "Les incontournables de la région"
+  },
+  {
+    "key": "f189",
+    "section_id": "region",
+    "section_label": "Explorer la région",
+    "tag": "h3",
+    "label": "Montpellier"
+  },
+  {
+    "key": "f190",
+    "section_id": "region",
+    "section_label": "Explorer la région",
+    "tag": "p",
+    "label": "≈ 20 min"
+  },
+  {
+    "key": "f191",
+    "section_id": "region",
+    "section_label": "Explorer la région",
+    "tag": "p",
+    "label": "Écusson, place de la Comédie, Peyrou, Jardin des Plantes, musée Fabre "
+  },
+  {
+    "key": "f192",
+    "section_id": "region",
+    "section_label": "Explorer la région",
+    "tag": "h3",
+    "label": "Sète"
+  },
+  {
+    "key": "f193",
+    "section_id": "region",
+    "section_label": "Explorer la région",
+    "tag": "p",
+    "label": "≈ 40 min"
+  },
+  {
+    "key": "f194",
+    "section_id": "region",
+    "section_label": "Explorer la région",
+    "tag": "p",
+    "label": "Port, canaux, Halles, Mont Saint-Clair, joutes, Théâtre de la Mer et f"
+  },
+  {
+    "key": "f195",
+    "section_id": "region",
+    "section_label": "Explorer la région",
+    "tag": "h3",
+    "label": "Aigues-Mortes"
+  },
+  {
+    "key": "f196",
+    "section_id": "region",
+    "section_label": "Explorer la région",
+    "tag": "p",
+    "label": "≈ 35 min"
+  },
+  {
+    "key": "f197",
+    "section_id": "region",
+    "section_label": "Explorer la région",
+    "tag": "p",
+    "label": "Remparts, Tour de Constance, salins et balades en bateau."
+  },
+  {
+    "key": "f198",
+    "section_id": "region",
+    "section_label": "Explorer la région",
+    "tag": "h3",
+    "label": "Camargue"
+  },
+  {
+    "key": "f199",
+    "section_id": "region",
+    "section_label": "Explorer la région",
+    "tag": "p",
+    "label": "≈ 40 min"
+  },
+  {
+    "key": "f200",
+    "section_id": "region",
+    "section_label": "Explorer la région",
+    "tag": "p",
+    "label": "Flamants roses, chevaux, manades et safaris 4×4."
+  },
+  {
+    "key": "f201",
+    "section_id": "region",
+    "section_label": "Explorer la région",
+    "tag": "h3",
+    "label": "Pic Saint-Loup"
+  },
+  {
+    "key": "f202",
+    "section_id": "region",
+    "section_label": "Explorer la région",
+    "tag": "p",
+    "label": "≈ 40 min"
+  },
+  {
+    "key": "f203",
+    "section_id": "region",
+    "section_label": "Explorer la région",
+    "tag": "p",
+    "label": "Randonnée, panoramas, vignobles et dégustations."
+  },
+  {
+    "key": "f204",
+    "section_id": "region",
+    "section_label": "Explorer la région",
+    "tag": "h3",
+    "label": "Saint-Guilhem-le-Désert"
+  },
+  {
+    "key": "f205",
+    "section_id": "region",
+    "section_label": "Explorer la région",
+    "tag": "p",
+    "label": "≈ 55 min"
+  },
+  {
+    "key": "f206",
+    "section_id": "region",
+    "section_label": "Explorer la région",
+    "tag": "p",
+    "label": "Village médiéval, abbaye et gorges de l’Hérault."
+  },
+  {
+    "key": "f207",
+    "section_id": "region",
+    "section_label": "Explorer la région",
+    "tag": "h3",
+    "label": "Pont du Gard"
+  },
+  {
+    "key": "f208",
+    "section_id": "region",
+    "section_label": "Explorer la région",
+    "tag": "p",
+    "label": "≈ 55 min"
+  },
+  {
+    "key": "f209",
+    "section_id": "region",
+    "section_label": "Explorer la région",
+    "tag": "p",
+    "label": "Aqueduc romain, musée et baignade dans le Gardon."
+  },
+  {
+    "key": "f210",
+    "section_id": "region",
+    "section_label": "Explorer la région",
+    "tag": "h3",
+    "label": "Sommières"
+  },
+  {
+    "key": "f211",
+    "section_id": "region",
+    "section_label": "Explorer la région",
+    "tag": "p",
+    "label": "≈ 25 min"
+  },
+  {
+    "key": "f212",
+    "section_id": "region",
+    "section_label": "Explorer la région",
+    "tag": "p",
+    "label": "Centre médiéval, marché, pont romain et terrasses."
+  },
+  {
+    "key": "f213",
+    "section_id": "week",
+    "section_label": "Semaine idéale",
+    "tag": "div",
+    "label": "Inspiration"
+  },
+  {
+    "key": "f214",
+    "section_id": "week",
+    "section_label": "Semaine idéale",
+    "tag": "h2",
+    "label": "Une semaine idéale"
+  },
+  {
+    "key": "f215",
+    "section_id": "week",
+    "section_label": "Semaine idéale",
+    "tag": "h3",
+    "label": "Installation & Baillargues"
+  },
+  {
+    "key": "f216",
+    "section_id": "week",
+    "section_label": "Semaine idéale",
+    "tag": "p",
+    "label": "Découverte du studio, dîner local et soirée tranquille."
+  },
+  {
+    "key": "f217",
+    "section_id": "week",
+    "section_label": "Semaine idéale",
+    "tag": "h3",
+    "label": "Carnon & Petit Travers"
+  },
+  {
+    "key": "f218",
+    "section_id": "week",
+    "section_label": "Semaine idéale",
+    "tag": "p",
+    "label": "Plage, port et restaurant en bord de mer."
+  },
+  {
+    "key": "f219",
+    "section_id": "week",
+    "section_label": "Semaine idéale",
+    "tag": "h3",
+    "label": "Montpellier"
+  },
+  {
+    "key": "f220",
+    "section_id": "week",
+    "section_label": "Semaine idéale",
+    "tag": "p",
+    "label": "Écusson, musée Fabre, shopping et Marché du Lez."
+  },
+  {
+    "key": "f221",
+    "section_id": "week",
+    "section_label": "Semaine idéale",
+    "tag": "h3",
+    "label": "Camargue"
+  },
+  {
+    "key": "f222",
+    "section_id": "week",
+    "section_label": "Semaine idéale",
+    "tag": "p",
+    "label": "Flamants roses, chevaux et Aigues-Mortes."
+  },
+  {
+    "key": "f223",
+    "section_id": "week",
+    "section_label": "Semaine idéale",
+    "tag": "h3",
+    "label": "Sète"
+  },
+  {
+    "key": "f224",
+    "section_id": "week",
+    "section_label": "Semaine idéale",
+    "tag": "p",
+    "label": "Halles, Mont Saint-Clair, plage et Théâtre de la Mer."
+  },
+  {
+    "key": "f225",
+    "section_id": "week",
+    "section_label": "Semaine idéale",
+    "tag": "h3",
+    "label": "Pic Saint-Loup"
+  },
+  {
+    "key": "f226",
+    "section_id": "week",
+    "section_label": "Semaine idéale",
+    "tag": "p",
+    "label": "Randonnée douce et vignobles."
+  },
+  {
+    "key": "f227",
+    "section_id": "week",
+    "section_label": "Semaine idéale",
+    "tag": "h3",
+    "label": "La Grande-Motte"
+  },
+  {
+    "key": "f228",
+    "section_id": "week",
+    "section_label": "Semaine idéale",
+    "tag": "p",
+    "label": "Plage, architecture, port et glace."
+  },
+  {
+    "key": "f229",
+    "section_id": "departure",
+    "section_label": "Checklist départ",
+    "tag": "div",
+    "label": "Départ"
+  },
+  {
+    "key": "f230",
+    "section_id": "departure",
+    "section_label": "Checklist départ",
+    "tag": "h2",
+    "label": "Checklist avant de partir"
+  },
+  {
+    "key": "f231",
+    "section_id": "departure",
+    "section_label": "Checklist départ",
+    "tag": "li",
+    "label": "Vider les poubelles et le cendrier."
+  },
+  {
+    "key": "f232",
+    "section_id": "departure",
+    "section_label": "Checklist départ",
+    "tag": "li",
+    "label": "Rassembler les serviettes et draps utilisés."
+  },
+  {
+    "key": "f233",
+    "section_id": "departure",
+    "section_label": "Checklist départ",
+    "tag": "li",
+    "label": "Fermer les volets."
+  },
+  {
+    "key": "f234",
+    "section_id": "departure",
+    "section_label": "Checklist départ",
+    "tag": "li",
+    "label": "Éteindre chauffage, climatisation et lumières."
+  },
+  {
+    "key": "f235",
+    "section_id": "departure",
+    "section_label": "Checklist départ",
+    "tag": "li",
+    "label": "Vider le réfrigérateur et le micro-ondes."
+  },
+  {
+    "key": "f236",
+    "section_id": "departure",
+    "section_label": "Checklist départ",
+    "tag": "li",
+    "label": "Remettre les clés dans la boîte sécurisée."
+  },
+  {
+    "key": "f237",
+    "section_id": "contacts",
+    "section_label": "Contacts / footer",
+    "tag": "div",
+    "label": "La Cabane Experience"
+  },
+  {
+    "key": "f238",
+    "section_id": "contacts",
+    "section_label": "Contacts / footer",
+    "tag": "h2",
+    "label": "Profitez de votre séjour comme un local."
+  },
+  {
+    "key": "f239",
+    "section_id": "contacts",
+    "section_label": "Contacts / footer",
+    "tag": "p",
+    "label": "Vanessa & Simon"
+  },
+  {
+    "key": "f240",
+    "section_id": "contacts",
+    "section_label": "Contacts / footer",
+    "tag": "h3",
+    "label": "📞 Simon"
+  },
+  {
+    "key": "f241",
+    "section_id": "contacts",
+    "section_label": "Contacts / footer",
+    "tag": "h3",
+    "label": "📞 Vanessa"
+  },
+  {
+    "key": "f242",
+    "section_id": "contacts",
+    "section_label": "Contacts / footer",
+    "tag": "h3",
+    "label": "🚨 Urgences"
+  },
+  {
+    "key": "f243",
+    "section_id": "contacts",
+    "section_label": "Contacts / footer",
+    "tag": "p",
+    "label": "112 · SAMU 15 · Police 17 · Pompiers 18"
+  }
+]
